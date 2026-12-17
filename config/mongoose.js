@@ -4,7 +4,7 @@ mongoose.set("strictQuery", true);
 
 let mongoDB =
   process.env.MONGODB_URI ||
-  "mongodb+srv://pintukumar:jvpp34btuf@cluster0.ss3rpdx.mongodb.net/test";
+  "mongodb://localhost:27017/app";
 
 mongoose.connect(mongoDB, {
   useNewUrlParser: "true",
